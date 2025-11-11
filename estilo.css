@@ -1,0 +1,56 @@
+/* Estilo general de tabla */
+.tabla-ranking {
+    width: 90%;
+    max-width: 800px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    font-family: 'Inter', sans-serif;
+    background-color: rgba(255, 255, 255, 0.05);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+/* Encabezados */
+.tabla-ranking th {
+    padding: 12px 15px;
+    background: #3498db; /* azul */
+    color: #fff;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Celdas */
+.tabla-ranking td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    color: #fff;
+    transition: background 0.3s ease;
+}
+
+/* Filas alternas */
+.tabla-ranking tr:nth-child(even) td {
+    background-color: rgba(255,255,255,0.08);
+}
+
+/* Efecto hover en filas */
+.tabla-ranking tr:hover td {
+    background-color: rgba(52, 152, 219, 0.3); /* azul suave */
+    cursor: pointer;
+}
+
+/* Resaltar fila superior si quieres */
+.tabla-ranking tr:first-child td {
+    font-weight: bold;
+}
+
+/* Adaptable a móviles */
+@media screen and (max-width: 600px) {
+    .tabla-ranking th, .tabla-ranking td {
+        padding: 10px 5px;
+        font-size: 0.9rem;
+    }
+}
